@@ -1,0 +1,30 @@
+[
+  {
+    "id": "txn_7928c0e2",
+    "type": "deposit",
+    "reference_id": "evt_1d7065ee",
+    "amount": 4936,
+    "timestamp": "2024-01-01T00:02:00"
+  },
+  {
+    "id": "txn_0ac1bde9",
+    "type": "deposit",
+    "reference_id": "evt_0b55cbdc",
+    "amount": 9718,
+    "timestamp": "2024-01-01T00:03:00"
+  },
+  {
+    "id": "txn_efb59262",
+    "type": "withdrawal",
+    "reference_id": "evt_c26717ed",
+    "amount": 5150,
+    "timestamp": "2024-01-01T00:10:00"
+  },
+  {
+    "id": "txn_87741495",
+    "type": "withdrawal",
+    "reference_id": "evt_bogus_0d6fc3",
+    "amount": 1028,
+    "timestamp": "2024-01-01T00:17:00"
+  }
+]

@@ -1,0 +1,44 @@
+[
+  {
+    "id": "evt_1d7065ee",
+    "type": "deposit",
+    "user_id": "user_0003",
+    "amount": 4936,
+    "timestamp": "2024-01-01T00:00:00"
+  },
+  {
+    "id": "evt_0b55cbdc",
+    "type": "deposit",
+    "user_id": "user_0051",
+    "amount": 9718,
+    "timestamp": "2024-01-01T00:01:00"
+  },
+  {
+    "id": "evt_c26717ed",
+    "type": "withdrawal",
+    "user_id": "user_0086",
+    "amount": 5150,
+    "timestamp": "2024-01-01T00:08:00"
+  },
+  {
+    "id": "evt_f80aaeb0",
+    "type": "deposit",
+    "user_id": "user_0036",
+    "amount": 9908,
+    "timestamp": "2024-01-01T00:16:00"
+  },
+  {
+    "id": "evt_f80aaeb0",
+    "type": "deposit",
+    "user_id": "user_0036",
+    "amount": 9908,
+    "timestamp": "2024-01-01T00:16:00"
+  },
+  {
+    "id": "evt_85252717",
+    "type": "withdrawal",
+    "user_id": "user_0039",
+    "amount": 1028,
+    "timestamp": "2024-01-01T00:15:00"
+  }
+]
